@@ -1,0 +1,58 @@
+import {
+  BadgeCheck,
+  Bell,
+  Building2,
+  CalendarDays,
+  ChartColumn,
+  Circle,
+  ClipboardCheck,
+  ClipboardList,
+  FileText,
+  HeartPulse,
+  Layers,
+  LayoutDashboard,
+  List,
+  Pill,
+  ScrollText,
+  Settings,
+  ShieldCheck,
+  SlidersHorizontal,
+  Stethoscope,
+  Syringe,
+  UserCog,
+  UserPlus,
+  UserRound,
+  Users,
+  type LucideIcon,
+} from "lucide-react";
+
+/** Icon names the backend catalog may send. Anything else falls back to a neutral dot. */
+const ICONS: Record<string, LucideIcon> = {
+  BadgeCheck,
+  Bell,
+  Building2,
+  CalendarDays,
+  BarChart3: ChartColumn,
+  ClipboardCheck,
+  ClipboardList,
+  FileText,
+  HeartPulse,
+  Layers,
+  LayoutDashboard,
+  List,
+  Pill,
+  ScrollText,
+  Settings,
+  ShieldCheck,
+  SlidersHorizontal,
+  Stethoscope,
+  Syringe,
+  UserCog,
+  UserPlus,
+  UserRound,
+  Users,
+};
+
+export function iconFor(name: string): LucideIcon {
+  return ICONS[name] ?? Circle;
+}
